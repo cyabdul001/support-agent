@@ -8,8 +8,8 @@ The agent reads each support ticket, looks up the order, and drafts a reply. Any
 
 | Week | Focus | Status |
 | --- | --- | --- |
-| 1 | Accounts, test store, 40 labeled tickets, threat model | In progress |
-| 2 | Agent core: schema, prompt, validation | — |
+| 1 | Accounts, test store, 40 labeled tickets, threat model | Done (threat model pending) |
+| 2 | Agent core: schema, prompt, validation | In progress |
 | 3 | Tools: order lookup, customer lookup, policy search | — |
 | 4 | Evals and guardrails, red-team set | — |
 | 5 | Deploy: webhooks, suggest-only mode | — |

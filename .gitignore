@@ -6,6 +6,7 @@
 # Generated data (contains store-specific IDs)
 data/orders_seeded.json
 data/freshdesk_ids.json
+data/results/
 
 # Python
 __pycache__/
