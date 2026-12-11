@@ -20,7 +20,7 @@ def chat(messages: list[dict], schema: dict) -> str:
             "stream": False,            # one complete answer, not word by word
             "options": {"temperature": 0},  # same ticket -> same answer (repeatable tests)
         },
-        timeout=180,
+        timeout=300,
     )
     resp.raise_for_status()
     return resp.json()["message"]["content"]
